@@ -1,0 +1,12 @@
+{
+  "name": "Rootquake",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Game": {
+        "$path": "src"
+      }
+    }
+  }
+}
